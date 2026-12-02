@@ -1,6 +1,6 @@
 # Ramos Corporate — Estratégia de Leads Internacionais
 
-**Paulo Ramos** | KW Alfa Carcavelos | AMI 16799  
+**Paulo Ramos** | Ramos Corporate | AMI 28004  
 📞 +351 937 275 747 | +31 655 956 117  
 📧 info.ramoscorporate@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/paulo-ramos-12768310b)

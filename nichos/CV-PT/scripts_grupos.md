@@ -1,6 +1,6 @@
 # Scripts Grupos - Diaspora Cabo-verdiana
 
-**Paulo Ramos | KW Alfa Carcavelos | AMI 16799**
+**Paulo Ramos | Ramos Corporate | AMI 28004**
 **Precos atualizados: Idealista junho 2026 | T2 bom estado: 150-200k | T2 novo: 230-270k**
 
 ---
@@ -44,7 +44,7 @@ N ta bu contacta pa ki ka N ta odja ki bu ta mora Holanda
 y N sabe ki mta kaboverdianu ki ta mora la ta pensa na ten
 un kaza na Portugal pa volta un dia, ou pa familia.
 
-N e konsultador imobiliario na Portugal - KW Alfa Carcavelos.
+N e konsultador imobiliario na Portugal - Ramos Corporate.
 N ten raizes kaboverdianus tambem, N fla kriol.
 
 Merkad di Kovilha ta subi +26% un anu so. Kaza di T2 ta kusta
@@ -73,7 +73,7 @@ De markt steeg +26% in 12 maanden. Jouw geld groeit mee.
 In Rotterdam betaal je dat in 2-3 jaar aan huur.
 In Covilha is het een eigen huis.
 
-Ik ben Paulo Ramos, makelaar bij KW Alfa Carcavelos.
+Ik ben Paulo Ramos, makelaar in Portugal.
 Ik heb Kaapverdische roots, ik spreek Crioulo, en ik ken
 het systeem aan beide kanten.
 
@@ -143,7 +143,7 @@ N ta djuda bu tud prosesu - mesa longi."
 
 [35-45s CTA]
 "Manda-m mensagem. N fla Kriolu, PT, Holandes.
-N e Paulo Ramos, KW Alfa Carcavelos."
+N e Paulo Ramos, Ramos Corporate."
 ```
 
 ---

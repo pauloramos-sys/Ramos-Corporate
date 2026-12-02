@@ -1,6 +1,6 @@
 # Nicho: Diaspora Cabo-verdiana
 
-**Consultor:** Paulo Ramos | KW Alfa Carcavelos | AMI 16799
+**Consultor:** Paulo Ramos | Ramos Corporate | AMI 28004
 **Atualizado:** Junho 2026 | Fonte precos: Idealista abril/junho 2026
 
 ---
@@ -88,7 +88,7 @@ A diaspora cabo-verdiana e um dos nichos mais estrategicos para Paulo Ramos por 
 ### Redes Fisicas - Covilha
 - Associacao de estudantes UBI
 - Igreja/associacoes culturais CV em Covilha e Fundao
-- Colegas KW Alfa com clientes PALOP
+- Colegas com clientes PALOP
 
 ---
 

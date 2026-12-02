@@ -4,7 +4,7 @@ Contactos: +351 937 275 747 | +31 655 956 117
 
 ## Script 1 - Post Facebook
 
-Hallo allemaal! Ik ben Paulo Ramos, makelaar bij KW Alfa in Carcavelos. Ik woon al jaren in Portugal en ik spreek Nederlands - ik heb 25 jaar in Nederland gewoond. Als je nadenkt over het kopen van een huis in Portugal, kan ik je helpen zonder taalbarriere. Stuur me een bericht. Paulo +351 937 275 747
+Hallo allemaal! Ik ben Paulo Ramos, makelaar in Portugal. Ik woon al jaren in Portugal en ik spreek Nederlands - ik heb 25 jaar in Nederland gewoond. Als je nadenkt over het kopen van een huis in Portugal, kan ik je helpen zonder taalbarriere. Stuur me een bericht. Paulo +351 937 275 747
 
 ## Script 2 - WhatsApp primeiro contacto
 

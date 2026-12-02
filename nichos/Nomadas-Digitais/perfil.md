@@ -1,6 +1,6 @@
 # Nicho: Nomadas Digitais
 
-**Paulo Ramos | KW Alfa Carcavelos | AMI 16799**
+**Paulo Ramos | Ramos Corporate | AMI 28004**
 **Mercados: Carcavelos (costa) + Covilha (interior)**
 **Linguas: EN | NL | PT | ES**
 

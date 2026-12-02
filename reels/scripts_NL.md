@@ -7,7 +7,7 @@ Lingua: Nederlands + legendas EN | Formato: Talking head
 HOOK: Ik woon in Portugal... en ik ben Nederlands. Dat is jouw voordeel.
 
 [3-20s] 25 jaar heb ik in Nederland gewoond. Ik ken de cultuur, ik ken het systeem, ik spreek de taal. Nu help ik Nederlanders en Belgen hun droomhuis kopen in Portugal - zonder verrassingen, zonder taalbarriere.
-[20-27s] Ik ben Paulo Ramos. Makelaar bij KW in Carcavelos. En ik ben de enige in Portugal die dit echt begrijpt.
+[20-27s] Ik ben Paulo Ramos. Makelaar in Portugal. En ik ben de enige in Portugal die dit echt begrijpt.
 [27-30s] Volg mij. Alles wat je moet weten - in het Nederlands.
 
 DICA: Filmar na praia de Carcavelos. Fixar no perfil.

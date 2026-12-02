@@ -1,6 +1,6 @@
 # Nicho: Almada / Grande Lisboa Sul
 
-**Consultor:** Paulo Ramos — KW Alfa Carcavelos | AMI 16799 | Ramos Corporate Unipessoal Lda
+**Consultor:** Paulo Ramos — Ramos Corporate | AMI 28004 | Ramos Corporate Unipessoal Lda
 
 ---
 
@@ -31,7 +31,7 @@ Perfil: 28–38 anos, trabalha em Lisboa (remoto/híbrido), primeiro imóvel, re
 Perfil: 40–65 anos, capital disponível 200–600 k€, quer rendimento 4–6% líquido.
 - Orçamento: 200.000 € – 600.000 €
 - Trigger: euribor a cair, turismo/arrendamento de longa duração
-- Canal: LinkedIn, grupos de investimento, referências KW
+- Canal: LinkedIn, grupos de investimento, referências
 
 ---
 
@@ -51,16 +51,16 @@ Perfil: 40–65 anos, capital disponível 200–600 k€, quer rendimento 4–6%
 ## 4. Scripts de Primeiro Contacto
 
 ### 🇵🇹 Português
-> "Olá [Nome], sou o Paulo Ramos, consultor imobiliário KW em Carcavelos. Estou a acompanhar vários empreendimentos de construção nova em Almada — preços 20–30% abaixo de Lisboa com acessibilidades excelentes. Tem interesse em receber informação?"
+> "Olá [Nome], sou o Paulo Ramos, consultor imobiliário. Estou a acompanhar vários empreendimentos de construção nova em Almada — preços 20–30% abaixo de Lisboa com acessibilidades excelentes. Tem interesse em receber informação?"
 
 ### 🇨🇻 Crioulo Cabo-Verdiano
-> "Oi [Nome], m'é Paulo Ramos, agente imobiliário KW. Tem oportunidad di construção nova na Almada — preço di Lisboa mas na Margem Sul. Quer m'manda informação?"
+> "Oi [Nome], m'é Paulo Ramos, agente imobiliário. Tem oportunidad di construção nova na Almada — preço di Lisboa mas na Margem Sul. Quer m'manda informação?"
 
 ### 🇬🇧 English
-> "Hi [Name], I'm Paulo Ramos, real estate consultant at KW Portugal. I'm working with several new-build developments in Almada — 20–30% below Lisbon prices, 10–15 min from the centre. Would you like details?"
+> "Hi [Name], I'm Paulo Ramos, real estate consultant in Portugal. I'm working with several new-build developments in Almada — 20–30% below Lisbon prices, 10–15 min from the centre. Would you like details?"
 
 ### 🇳🇱 Nederlands
-> "Hoi [Naam], ik ben Paulo Ramos, makelaar bij KW Portugal. Ik begeleid meerdere nieuwbouwprojecten in Almada — 20–30% goedkoper dan Lissabon, op 10–15 minuten van het centrum. Wil je meer informatie?"
+> "Hoi [Naam], ik ben Paulo Ramos, makelaar in Portugal. Ik begeleid meerdere nieuwbouwprojecten in Almada — 20–30% goedkoper dan Lissabon, op 10–15 minuten van het centrum. Wil je meer informatie?"
 
 ---
 
@@ -79,14 +79,14 @@ Perfil: 40–65 anos, capital disponível 200–600 k€, quer rendimento 4–6%
 
 - Conhece a margem sul pessoalmente (família/contactos em Almada/Setúbal)
 - Multilíngue: PT / NL / EN / ES / Crioulo — acesso a nichos que a concorrência não alcança
-- Rede KW Alfa Carcavelos com acesso privilegiado a pipeline de CN
+- Rede de contactos com acesso a pipeline de construção nova
 - Especialista em perfil diáspora e comunidade cabo-verdiana
 
 ---
 
 ## 7. Documentos Relacionados
 
-- `Nicho_Almada_Grande_Lisboa.docx` — perfil completo (Google Drive KW)
+- `Nicho_Almada_Grande_Lisboa.docx` — perfil completo (Google Drive)
 - CRM: Ramos_Corporate_CRM.xlsx — pipeline Almada
 
 ---
